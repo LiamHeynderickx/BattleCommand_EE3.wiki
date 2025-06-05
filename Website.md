@@ -105,9 +105,9 @@ Below, you can see screenshots of the front-end interface along with console log
 ![EasyBot](https://github.com/user-attachments/assets/09bbc407-e776-4298-85bf-b8bb9eea3615)
 
 
-*   **Normal difficulty:**
+*   **Hard difficulty:**
 
-![NormalBot](https://github.com/user-attachments/assets/ab18e59e-5264-4730-b412-a2e7001fd9ee)
+![HardBot](https://github.com/user-attachments/assets/8b25ef09-7cef-40af-b3e1-db8e2e583327)
 
 
 ## The Game (updated frontend)
