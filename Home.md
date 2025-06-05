@@ -55,9 +55,3 @@ The system comprises several interconnected modules, each handling a distinct fu
     
 *   **LED Board Module (2x)**: Displays game states via an LED grid.
     
-
-## Block Diagram
-
-Our block diagram also shows an overview of how we plan our entire project to look.
-
-<img class="op-uc-image op-uc-image_inline" src="/api/v3/attachments/190/content">
